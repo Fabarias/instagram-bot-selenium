@@ -1,0 +1,16 @@
+{
+    "credentials": {
+        "username": "WRITE_YOUR_USERNAME_HERE",
+        "password": "WRITE_YOUR_PASSWORD_HERE"
+    },
+
+    "preferences": {
+        "daily_limit": 10
+    },
+
+    "whitelist": [
+        "my_best_friend",
+        "my_idol",
+        "my_favorite_artist"
+    ]
+}

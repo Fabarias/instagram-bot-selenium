@@ -1,0 +1,13 @@
+# Ignorando archivo inicial de configuración
+config.json
+
+# Python Trash
+__pycache__/
+*.py[cod]
+ven/
+.env
+
+# Ejecutables (Subidos para Releases)
+build/
+dist/
+*.spec
